@@ -1,2 +1,2 @@
 Welcome to the Tools wiki!
-[RedisDoc](jxlss.cn)
+[RedisDoc](https://jxlss.cn)
